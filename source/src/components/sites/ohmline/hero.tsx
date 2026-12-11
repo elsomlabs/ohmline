@@ -195,7 +195,10 @@ export function Hero() {
   );
 }
 
-/** Centred statement: lines rise in, and the red word swaps behind a red wipe. */
+/**
+ * Centred statement on three lines: the opening words, the red word on its own line
+ * (swapping behind a red wipe), then the rest of the sentence. Lines rise in.
+ */
 export function Statement() {
   const [ref, inView] = useInView<HTMLElement>(0.35);
   const [index, setIndex] = useState(0);
@@ -248,7 +251,9 @@ export function Statement() {
   return (
     <section ref={ref} className={s.statement} data-in={inView || undefined}>
       <h2 className={s.statementText}>
-        {before.map(w)}{" "}
+        {before.map(w)}
+        {/* The changing word sits on its own line so the text around it never moves. */}
+        <br />
         <span className={s.stWord} style={{ transitionDelay: `${(n++ * 0.025).toFixed(3)}s` }}>
           <span>
             <span className={s.rotator} style={width ? { width } : undefined} data-wipe={wipe}>
@@ -259,7 +264,8 @@ export function Statement() {
               </span>
             </span>
           </span>
-        </span>{" "}
+        </span>
+        <br />
         {after.map(w)}
       </h2>
     </section>
