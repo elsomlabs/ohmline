@@ -1,0 +1,10 @@
+// Publishes the static site in site/ as it is. No build step.
+// The Next.js source in source/ is not deployed.
+{
+  "name": "ohmline",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}

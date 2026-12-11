@@ -1,0 +1,8 @@
+{
+  "name": "ohmline-static",
+  "private": true,
+  "description": "Static build of the Ohmline homepage. The Next.js source is in source/.",
+  "scripts": {
+    "build": "echo \"Static site: nothing to build\""
+  }
+}
