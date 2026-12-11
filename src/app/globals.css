@@ -1,0 +1,6 @@
+/* Minimal global reset. All Ohmline styling lives in ohmline.module.css. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
